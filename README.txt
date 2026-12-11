@@ -1,11 +1,10 @@
-SEBFIT v2.3.0 - Pausentimer
+SEBFIT v2.3.1
 
-Waehrend eines laufenden Trainings ersetzt ein Pausentimer die bisherige untere Navigationsleiste. Nach Abhaken eines Satzes startet automatisch die zur Uebung passende Pause. Pause stoppt den Countdown und wird zu Weiter; Stopp beendet die Pause sofort. Das Abhaken eines weiteren Satzes startet eine neue Pause. Die Zeit basiert auf einer absoluten Endzeit, so dass der Countdown auch nach kurzzeitigem Wechsel der App korrekt fortgesetzt wird, sofern die Browser-Sitzung bestehen bleibt. Es gibt kein garantiertes akustisches Signal oder Hintergrund-Benachrichtigung.
+NEU: Unter Historie kann ein abgeschlossenes Training einzeln geloescht werden. Vor dem Loeschen wird eine Sicherheitsabfrage angezeigt. Danach erscheint fuer zehn Sekunden ein Rueckgaengig-Button. Geloeschte Eintraege werden unmittelbar aus dem lokalen Trainingsspeicher entfernt. Die Diagramme, Kalender, Wochenstatistik, Trainingsvolumen, zuletzt verwendeten Gewichte/Wiederholungen sowie JSON-, CSV- und Garmin-TCX-Export beruhen ausschliesslich auf den verbleibenden Trainings. Rueckgaengig stellt den Eintrag und die Auswertungen wieder her. Nach zehn Sekunden oder Neuladen ist Rueckgaengig nicht mehr moeglich.
 
-Empfohlene Zeiten: schwere Uebungen 120 bis 150 s, Maschinen 90 bis 120 s, Isolation 75 bis 90 s, Bauch 60 s. Tag 4 hat teilweise kuerzere Pausen. Die Zeit wird neben jeder Uebung angezeigt. Bei individuell hinzugefuegten Uebungen wird eine Standardzeit anhand des Namens/der Muskelgruppe gewaehlt.
+UPDATE: In der bisherigen App zuerst Daten > JSON Backup. ZIP entpacken, alle Dateien im GitHub Pages Repository ersetzen, auf main committen, Deployment abwarten und SEBFIT online neu oeffnen. Die Versionsnummer steht in app.js, sw.js und version.json.
 
-Historie und Daten sind nur ausserhalb der laufenden Trainingsansicht ueber die Hauptnavigation erreichbar. Um waehrend eines Trainings darauf zuzugreifen: Zurueck zur Uebersicht, dort die Navigationsbuttons verwenden.
+Bestehende Speicherkeys sebfit_v1 und sebfit_custom_plans_v1 bleiben erhalten. Offline, Pausentimer, Trainingsplan-Editor und automatische Vorbelegung bleiben vorhanden.
 
-Update: JSON Backup exportieren; ZIP entpacken; alle Dateien im GitHub Pages Repository ersetzen; committen; Deployment abwarten; App online oeffnen und Update installieren. Bestehende lokale Speicherkeys bleiben erhalten: sebfit_v1, sebfit_custom_plans_v1.
-
-Die Illustrationen sind generierte schematische Fitnessgeraete, keine verifizierten Original-McFit-Geraete. Visual in this file was generated with Microsoft Copilot.
+Generierte schematische Geraeteillustrationen, keine verifizierten Original-McFit-Fotos.
+Visual in this file was generated with Microsoft Copilot.
