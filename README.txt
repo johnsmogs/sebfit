@@ -1,15 +1,15 @@
-SEBFIT v2.2.0
+SEBFIT v2.2.1
 
-NEU: Zu jeder Uebung zeigt die App die zuletzt abgeschlossenen Satzwerte fuer Last (kg) und Wiederholungen. Beim Start einer neuen Einheit werden beide Werte fuer jeden Satz automatisch vorbefuellt. Nur abgehakte Saetze aus abgeschlossenen Trainings werden beruecksichtigt. Wenn der letzte entsprechende Satz nicht abgeschlossen war, wird ein aelterer abgeschlossener Satz gesucht. Ein geaenderter Uebungsname gilt als neue Uebung fuer den historischen Abgleich. Daten aus SEBFIT v2.1 werden anhand des Uebungsnamens wiederverwendet.
+Neu:
+Tag 1: Rueckenzugmaschine und Trizeps Dip Maschine hinzugefuegt.
+Tag 2: Kreuzhebemaschine, Beinbeuger sitzend, Bauchmuskelbank entfernt. Abduktionsmaschine, Klappsitz Bauchmaschine sitzend und Bauchmuskelmaschine sitzend hinzugefuegt.
+Tag 3: Ruderzugstation und Butterfly mit Griffen hinzugefuegt.
+Startbildschirm: Ueberschrift "Dein Training. Dein Fortschritt." entfernt.
+Tag 4 bleibt unveraendert.
 
-UPDATE UEBER GITHUB PAGES
-1. Vor dem Update unter Daten > JSON Backup eine Sicherung anlegen.
-2. ZIP entpacken und alle Dateien im Root des Repositories ersetzen (einschliesslich app.js, sw.js und version.json).
-3. Auf main committen; GitHub Pages Deployment abwarten.
-4. SEBFIT auf dem iPhone online oeffnen und Update installieren. Falls noetig App erneut starten.
-5. Fuer kuenftige Releases die Versionsnummer in app.js, sw.js und version.json identisch erhoehen.
+Vor dem Update: Daten > JSON Backup sichern. ZIP entpacken und alle Dateien im GitHub Repository ersetzen, Commit auf main und GitHub Pages Deployment abwarten. App online oeffnen und Update installieren.
 
-Bestehende lokale Speicher-Keys bleiben unveraendert: sebfit_v1 und sebfit_custom_plans_v1. Daten bleiben nur innerhalb derselben Browser-/App-Installation erhalten; Backups regelmaessig exportieren. Keine Server-Synchronisierung.
-Garmin TCX ist ein Best-Effort-Aktivitaetsexport; native Krafttrainingssaetze werden nicht garantiert importiert.
-Die Illustrationen sind generierte schematische Fitnessgeraete, keine verifizierten Original-McFit-Fotos.
+Individuell bearbeitete Plaene werden bei der ersten Installation von 2.2.1 einmalig um die gewuenschten Aenderungen migriert, sofern die jeweiligen Muskelgruppen noch existieren. Andere individuelle Aenderungen bleiben bestehen. Bereits laufende und abgeschlossene Trainings werden nicht umgeschrieben. Reset im Editor setzt auf den neuen Standard zurueck.
+
+Die zusaetzlichen Maschinen nutzen schematische Ersatzillustrationen, keine authentischen McFit-Geraetebilder.
 Visual in this file was generated with Microsoft Copilot.
