@@ -1,4 +1,4 @@
-SEBFIT v2.0.0 - GitHub Pages
+SEBFIT v2.1.0 - GitHub Pages
 
 INSTALLATION
 1. Alle entpackten Dateien direkt in den Root deines GitHub-Repositories hochladen, inklusive der NEUEN app.js und version.json.
@@ -9,10 +9,10 @@ INSTALLATION
 SPAETERE UPDATES
 1. Aendere Code/Assets.
 2. Erhoehe die gleiche Versionsnummer im Format MAJOR.MINOR.PATCH an DREI Stellen:
-   - app.js: const VERSION='2.0.0'
-   - sw.js: const RELEASE='2.0.0'
-   - version.json: "version":"2.0.0"
-   Beispiel: 2.0.0 -> 2.0.1 fuer Fehlerkorrekturen, 2.1.0 fuer neue Funktionen.
+   - app.js: const VERSION='2.1.0'
+   - sw.js: const RELEASE='2.1.0'
+   - version.json: "version":"2.1.0"
+   Beispiel: 2.1.0 -> 2.0.1 fuer Fehlerkorrekturen, 2.1.0 fuer neue Funktionen.
 3. Alle geaenderten Dateien in GitHub auf main hochladen und committen. Warten bis GitHub Pages das Deployment abgeschlossen hat.
 4. SEBFIT online oeffnen. Die App prueft bei Start und bei Rueckkehr in die App sowie unter Daten > Jetzt nach Updates suchen.
 5. Wenn ein Update angezeigt wird, auf Jetzt aktualisieren tippen. Der neue Service Worker aktiviert sich und laedt die App neu.
@@ -28,3 +28,6 @@ WICHTIG
 - Garmin TCX ist ein Best-Effort-Aktivitaetsexport und kein Import nativer Krafttrainingssaetze.
 - Nicht offizielles McFit-Produkt.
 Visual in this file was generated with Microsoft Copilot.
+
+TRAININGSPLAN-EDITOR
+Training > Trainingsplan bearbeiten: Tag auswaehlen, Uebungen/Gruppen hinzufuegen, entfernen, umbenennen und umsortieren. Satzanzahl, Wiederholungsbereich und Bildindex aendern. Automatische lokale Speicherung. JSON Backup enthaelt nun auch customPlans. Bestehende Trainingseintraege werden nicht veraendert.

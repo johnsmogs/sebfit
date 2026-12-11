@@ -1,4 +1,4 @@
-const RELEASE='2.0.0';
+const RELEASE='2.1.0';
 const CACHE='sebfit-app-v'+RELEASE;
 const ASSETS=['./','./index.html','./app.js','./exercises.png','./manifest.webmanifest','./icon.svg','./version.json'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS.map(path=>new Request(path,{cache:'reload'})))))});
