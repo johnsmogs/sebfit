@@ -1,10 +1,15 @@
-SEBFIT v2.3.1
+SEBFIT v2.3.2
 
-NEU: Unter Historie kann ein abgeschlossenes Training einzeln geloescht werden. Vor dem Loeschen wird eine Sicherheitsabfrage angezeigt. Danach erscheint fuer zehn Sekunden ein Rueckgaengig-Button. Geloeschte Eintraege werden unmittelbar aus dem lokalen Trainingsspeicher entfernt. Die Diagramme, Kalender, Wochenstatistik, Trainingsvolumen, zuletzt verwendeten Gewichte/Wiederholungen sowie JSON-, CSV- und Garmin-TCX-Export beruhen ausschliesslich auf den verbleibenden Trainings. Rueckgaengig stellt den Eintrag und die Auswertungen wieder her. Nach zehn Sekunden oder Neuladen ist Rueckgaengig nicht mehr moeglich.
+NEU
+- Jede Satzpause ist einheitlich 60 Sekunden; Pause, Weiter und Stopp bleiben erhalten.
+- Nach Ablauf ertönt eine sanfte dreistufige Tonfolge (C5, E5, G5) per Web Audio API. Audio wird erst durch Benutzerinteraktion freigeschaltet. iOS Safari kann die Wiedergabe bei gesperrtem Bildschirm oder im Hintergrund einschränken; ein Alarm im Hintergrund ist nicht garantiert.
+- Beim Start eines neuen Trainings werden ALLE Sätze einer Übung mit dem bisher höchsten Gewicht und der bisher höchsten Wiederholungszahl aus erledigten Sätzen abgeschlossener Trainings vorbefüllt. Die beiden Maximalwerte werden unabhängig voneinander ermittelt und können aus unterschiedlichen Sätzen oder Trainings stammen. Die Werte sind Vorschläge und bleiben bearbeitbar. Gelöschte Trainings werden nicht berücksichtigt.
 
-UPDATE: In der bisherigen App zuerst Daten > JSON Backup. ZIP entpacken, alle Dateien im GitHub Pages Repository ersetzen, auf main committen, Deployment abwarten und SEBFIT online neu oeffnen. Die Versionsnummer steht in app.js, sw.js und version.json.
+UPDATE
+1. Vorher Daten > JSON Backup exportieren.
+2. ZIP entpacken, alle Dateien in GitHub Pages Repository ersetzen und committen.
+3. GitHub Pages Deployment abwarten, SEBFIT online öffnen und Update installieren.
+4. Bestehende lokale Speicherkeys sebfit_v1 und sebfit_custom_plans_v1 bleiben erhalten.
 
-Bestehende Speicherkeys sebfit_v1 und sebfit_custom_plans_v1 bleiben erhalten. Offline, Pausentimer, Trainingsplan-Editor und automatische Vorbelegung bleiben vorhanden.
-
-Generierte schematische Geraeteillustrationen, keine verifizierten Original-McFit-Fotos.
+Generierte schematische Geräteillustrationen, keine verifizierten Original-McFit-Fotos.
 Visual in this file was generated with Microsoft Copilot.
